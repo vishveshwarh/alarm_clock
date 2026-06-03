@@ -1,0 +1,8 @@
+# No external dependencies required.
+# All libraries used are part of Python's standard library:
+#   - threading  (background alarm threads)
+#   - datetime   (time parsing and comparison)
+#   - uuid       (unique alarm IDs)
+#   - dataclasses (Alarm model)
+#   - winsound   (Windows sound — built-in on Windows)
+#   - sys, os    (platform detection, cross-platform sound fallback)
